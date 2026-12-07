@@ -6,6 +6,12 @@ New release entries are generated from Conventional Commits messages by semantic
 
 Historical dates are taken from Git tags. Dates are omitted where no matching tag exists.
 
+## [0.4.6](https://github.com/srcery-colors/srcery-vscode/compare/v0.4.5...v0.4.6) (2026-12-07)
+
+### Bug Fixes
+
+* **theme:** reduce indent guide and whitespace contrast ([#141](https://github.com/srcery-colors/srcery-vscode/issues/141)) ([f427f02](https://github.com/srcery-colors/srcery-vscode/commit/f427f023b2aaa12cb9aae8f59f705bf9073a37e8))
+
 ## [0.4.5](https://github.com/srcery-colors/srcery-vscode/compare/v0.4.4...v0.4.5) (2026-11-25)
 
 ### Bug Fixes
