@@ -204,8 +204,8 @@ importers:
         specifier: 10.4.1
         version: 10.4.1
       ovsx:
-        specifier: 1.4.0
-        version: 1.4.0(supports-color@7.2.0)
+        specifier: 1.5.0
+        version: 1.5.0(supports-color@7.2.0)
       semantic-release:
         specifier: 26.0.2
         version: 26.0.2(supports-color@7.2.0)
@@ -1741,8 +1741,8 @@ packages:
     resolution: {integrity: sha512-++Zlftm0kVLPmzC06t6epuWmcRMDbI4z5P3NNX979WA/k23+NtSOynEGzsVfZwguKw2mi5umVgnBlJQMwRz4Pg==}
     engines: {node: '>=20'}
 
-  ovsx@1.4.0:
-    resolution: {integrity: sha512-QrbKEXh9EEaDfZ8kojxtsRkJTXXdhX4zH3gweANSbonDlMF69vDjLm0cYQFQOExlVAQ+0A0F5CATawTG/iN4iw==}
+  ovsx@1.5.0:
+    resolution: {integrity: sha512-ohEnUIrsZEGpbGs3yCIKo8ltMDOLZNy+P8SOV+g4IZzpBFojm1xA3X/TMnNb/sYULOLXFraYSTY2nflat0fgmQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -3735,7 +3735,7 @@ snapshots:
       powershell-utils: 0.2.1
       wsl-utils: 1.0.1
 
-  ovsx@1.4.0(supports-color@7.2.0):
+  ovsx@1.5.0(supports-color@7.2.0):
     dependencies:
       '@inquirer/prompts': 7.10.1
       '@vscode/vsce': 4.1.1(supports-color@7.2.0)
