@@ -201,8 +201,8 @@ importers:
         specifier: 4.1.1
         version: 4.1.1(supports-color@7.2.0)
       conventional-changelog-conventionalcommits:
-        specifier: 10.4.1
-        version: 10.4.1
+        specifier: 10.4.2
+        version: 10.4.2
       ovsx:
         specifier: 1.5.0
         version: 1.5.0(supports-color@7.2.0)
@@ -1062,8 +1062,8 @@ packages:
     resolution: {integrity: sha512-GqQSO787JLLgI8MMoJUbtTbFfdMUR7P6PUBg+p4fpcFmfWm/cMxcL4ELl6d2gRRu0dCRKri3WbVekEop27KaXQ==}
     engines: {node: '>=22'}
 
-  conventional-changelog-conventionalcommits@10.4.1:
-    resolution: {integrity: sha512-jS1LRFSbRoAr6JbhhRy1JYfNNUj5LM3+v49hRE03CgccsiYqgdVj/RTmrw4J1rylrqijHwdOlJWiJa61JHOgHg==}
+  conventional-changelog-conventionalcommits@10.4.2:
+    resolution: {integrity: sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==}
     engines: {node: '>=22'}
 
   conventional-changelog-writer@9.3.0:
@@ -2734,7 +2734,7 @@ snapshots:
     dependencies:
       '@semantic-release/core': 1.0.0(supports-color@7.2.0)
       conventional-changelog-angular: 9.4.2
-      conventional-changelog-conventionalcommits: 10.4.1
+      conventional-changelog-conventionalcommits: 10.4.2
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.6
       debug: 4.4.3(supports-color@7.2.0)
@@ -2845,7 +2845,7 @@ snapshots:
     dependencies:
       '@semantic-release/core': 1.0.0(supports-color@7.2.0)
       conventional-changelog-angular: 9.4.2
-      conventional-changelog-conventionalcommits: 10.4.1
+      conventional-changelog-conventionalcommits: 10.4.2
       conventional-changelog-writer: 9.3.0
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.6
@@ -3108,7 +3108,7 @@ snapshots:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
-  conventional-changelog-conventionalcommits@10.4.1:
+  conventional-changelog-conventionalcommits@10.4.2:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
